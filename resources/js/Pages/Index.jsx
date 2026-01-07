@@ -9,8 +9,8 @@ export default function Index(props) {
 
     return (
         <>
-        
-            <Navbar title='Puff Vapor' user={props.auth.user} cart={props.cart}/>
+
+            <Navbar title='THRIFTORA' user={props.auth.user} cart={props.cart}/>
             <div className="container-sm min-h-screen mx-auto px-12">
                 <Carousel />
                 <section id="service" className="mt-24">

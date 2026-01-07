@@ -23,7 +23,8 @@ class AdminController extends Controller
     }
 
 
-    public function delete(string $id) {
+    public function delete(string $id)
+    {
         $user = User::all()->Where('id', $id);
         $user->firstOrFail()->delete();
         return redirect()->back()->with('message', 'Data berhasil dihapus');
@@ -79,7 +80,7 @@ class AdminController extends Controller
     public function productUpdate(Request $request, string $id)
     {
         $product = Product::where('id', $id)->first();
-        if($request->file('image')) {
+        if ($request->file('image') && $product->image != null) {
             Storage::disk('public')->delete($product->image);
         }
 
@@ -103,7 +104,7 @@ class AdminController extends Controller
         return redirect()->route('product-details');
     }
 
-    
+
 
     public function makeAdmin(string $id)
     {

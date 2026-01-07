@@ -18,12 +18,10 @@ const Footer = () => {
                         />
                     </svg>
                     <h1 className="text-3xl font-bold text-primary-content">
-                        Puff Vapor
+                        THRIFTORA
                     </h1>
                     <p className="text-lg">
-                        Elevate your vape experience with Puff Vapor. Discover
-                        premium e-liquids, cutting-edge devices, and accessories
-                        for an unparalleled journey. Satisfaction guaranteed.
+                        Discover a curated collection of pre-loved fashion treasures at THRIFTORA. We bring you a wide range of quality second-hand clothing, from vintage finds to contemporary styles, all at unbeatable prices. Every piece is handpicked for its uniqueness and quality, giving you the perfect mix of sustainability and style. Embrace the thrill of thrifting with THRIFTORA, where fashion meets affordability.
                         💨✨
                     </p>
                 </div>

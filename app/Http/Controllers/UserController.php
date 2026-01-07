@@ -132,7 +132,7 @@ class UserController extends Controller
         $params = array(
             'transaction_details' => array(
                 'order_id' => rand(),
-                'gross_amount' => $request->price,
+                'gross_amount' => (int)$request->price,
             ),
             'customer_details' => array(
                 'first_name' => $request->username,

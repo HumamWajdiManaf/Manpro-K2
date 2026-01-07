@@ -118,7 +118,7 @@ export default function Cart(props) {
     return (
         <>
             <Navbar
-                title="Puff Vapor"
+                title="THRIFTORA"
                 user={props.auth.user}
                 cart={quantityTotal()}
             />

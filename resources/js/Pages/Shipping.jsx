@@ -114,7 +114,7 @@ export default function Shipping(props) {
     return (
         <>
             <Navbar
-                title="Puff Vapor"
+                title="THRIFTORA"
                 user={props.auth.user}
                 cart={props.cart}
             />
